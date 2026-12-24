@@ -1,0 +1,22 @@
+[project]
+name = "private-python-code-library"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "lukilme", email = "kilmerluisluk12@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+private-python-code-library = "private_python_code_library:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
